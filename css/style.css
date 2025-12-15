@@ -1,0 +1,91 @@
+:root {
+  --orange-color: hsl(12, 88%, 59%);
+}
+
+/* start navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+}
+.navbar .btn {
+  background-color: var(--orange-color);
+  color: white;
+  border: none;
+}
+
+.navbar a:hover {
+  opacity: 0.6;
+}
+
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+/* end navbar */
+/* start landing */
+.landing button {
+  background-color: var(--orange-color);
+  color: white;
+  border: none;
+}
+.landing {
+  position: relative;
+  overflow: hidden;
+}
+.landing::before {
+  content: "";
+  position: absolute;
+  top: -200px;
+  right: -200px;
+  width: 600px;
+  height: 600px;
+  background-image: url(/images/bg-tablet-pattern.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  z-index: -1;
+}
+/* end landing */
+/* start features */
+.features span {
+  background-color: var(--orange-color);
+  color: white;
+  width: 50px;
+  height: 50px;
+}
+/* end features */
+/* start simplfy */
+.simplfy {
+  background-color: var(--orange-color);
+  position: relative;
+  overflow: hidden;
+}
+.simplfy::before {
+  content: "";
+  position: absolute;
+  bottom: -200px;
+  left: -200px;
+  width: 500px;
+  height: 500px;
+  background-image: url(/images/bg-tablet-pattern.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0.4;
+}
+.simplfy button {
+  background-color: white;
+  color: var(--orange-color);
+  border: none;
+}
+/* end simplfy */
+.footer {
+  background-color: hsl(233, 12%, 13%);
+}
+
+.footer label {
+  background-color: var(--orange-color);
+  color: white;
+  cursor: pointer;
+  width: 50px;
+  height: 30px;
+  border: none;
+  text-align: center;
+}
